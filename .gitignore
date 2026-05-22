@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.mp4.out
+*.mp4
+remove_trans_*/
+cuts.json
+timeline.png
+thumbs/
